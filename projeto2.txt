@@ -1,0 +1,259 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  22852 10084 ?        Ss   mai28   0:06 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    mai28   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    mai28   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-rcu_g]
+root           5  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-rcu_p]
+root           6  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-slub_]
+root           7  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/0:0H-events_highpri]
+root          12  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-mm_pe]
+root          13  0.0  0.0      0     0 ?        I    mai28   0:00 [rcu_tasks_kthread]
+root          14  0.0  0.0      0     0 ?        I    mai28   0:00 [rcu_tasks_rude_kthread]
+root          15  0.0  0.0      0     0 ?        I    mai28   0:00 [rcu_tasks_trace_kthread]
+root          16  0.0  0.0      0     0 ?        S    mai28   0:00 [ksoftirqd/0]
+root          17  0.0  0.0      0     0 ?        I    mai28   0:27 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    mai28   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    mai28   0:00 [idle_inject/0]
+root          20  0.0  0.0      0     0 ?        S    mai28   0:00 [cpuhp/0]
+root          21  0.0  0.0      0     0 ?        S    mai28   0:00 [cpuhp/1]
+root          22  0.0  0.0      0     0 ?        S    mai28   0:00 [idle_inject/1]
+root          23  0.0  0.0      0     0 ?        S    mai28   0:00 [migration/1]
+root          24  0.0  0.0      0     0 ?        S    mai28   0:00 [ksoftirqd/1]
+root          26  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/1:0H-events_highpri]
+root          27  0.0  0.0      0     0 ?        S    mai28   0:00 [cpuhp/2]
+root          28  0.0  0.0      0     0 ?        S    mai28   0:00 [idle_inject/2]
+root          29  0.0  0.0      0     0 ?        S    mai28   0:00 [migration/2]
+root          30  0.0  0.0      0     0 ?        S    mai28   0:00 [ksoftirqd/2]
+root          32  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/2:0H-events_highpri]
+root          33  0.0  0.0      0     0 ?        S    mai28   0:00 [cpuhp/3]
+root          34  0.0  0.0      0     0 ?        S    mai28   0:00 [idle_inject/3]
+root          35  0.0  0.0      0     0 ?        S    mai28   0:00 [migration/3]
+root          36  0.0  0.0      0     0 ?        S    mai28   0:00 [ksoftirqd/3]
+root          38  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/3:0H-events_highpri]
+root          39  0.0  0.0      0     0 ?        S    mai28   0:00 [kdevtmpfs]
+root          40  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-inet_]
+root          41  0.0  0.0      0     0 ?        S    mai28   0:00 [kauditd]
+root          42  0.0  0.0      0     0 ?        S    mai28   0:00 [khungtaskd]
+root          43  0.0  0.0      0     0 ?        S    mai28   0:00 [oom_reaper]
+root          46  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-write]
+root          47  0.0  0.0      0     0 ?        S    mai28   1:19 [kcompactd0]
+root          48  0.0  0.0      0     0 ?        SN   mai28   0:00 [ksmd]
+root          50  0.0  0.0      0     0 ?        SN   mai28   0:00 [khugepaged]
+root          51  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-kinte]
+root          52  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-kbloc]
+root          53  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-blkcg]
+root          54  0.0  0.0      0     0 ?        S    mai28   0:00 [irq/9-acpi]
+root          55  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-tpm_d]
+root          56  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-ata_s]
+root          57  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-md]
+root          58  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-md_bi]
+root          59  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-edac-]
+root          60  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-devfr]
+root          61  0.0  0.0      0     0 ?        S    mai28   0:00 [watchdogd]
+root          62  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-quota]
+root          63  0.0  0.0      0     0 ?        I<   mai28   0:08 [kworker/2:1H-kblockd]
+root          65  0.0  0.0      0     0 ?        S    mai28   0:14 [kswapd0]
+root          66  0.0  0.0      0     0 ?        S    mai28   0:00 [ecryptfs-kthread]
+root          67  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-kthro]
+root          69  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-acpi_]
+root          72  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-mld]
+root          74  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-ipv6_]
+root          75  0.0  0.0      0     0 ?        I<   mai28   0:02 [kworker/1:1H-events_highpri]
+root          82  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-kstrp]
+root          84  0.0  0.0      0     0 ?        I<   mai28   0:24 [kworker/u9:0-i915_flip]
+root          89  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-crypt]
+root         100  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-charg]
+root         125  0.0  0.0      0     0 ?        I<   mai28   0:02 [kworker/0:1H-events_highpri]
+root         144  0.0  0.0      0     0 ?        I<   mai28   0:03 [kworker/3:1H-events_highpri]
+root         155  0.0  0.0      0     0 ?        S    mai28   0:00 [napi/eth%d-8193]
+root         156  0.0  0.0      0     0 ?        S    mai28   0:00 [napi/eth%d-0]
+root         158  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_0]
+root         159  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         160  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_1]
+root         161  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         162  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_2]
+root         163  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         164  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_3]
+root         165  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         166  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_4]
+root         167  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         168  0.0  0.0      0     0 ?        S    mai28   0:00 [scsi_eh_5]
+root         169  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-scsi_]
+root         198  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-raid5]
+root         258  0.0  0.0      0     0 ?        S    mai28   0:01 [jbd2/sda1-8]
+root         259  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-ext4-]
+root         316  0.0  0.2  58920 14856 ?        S<s  mai28   0:02 /usr/lib/systemd/systemd-journald
+root         369  0.0  0.1  30068  6324 ?        Ss   mai28   0:01 /usr/lib/systemd/systemd-udevd
+root         372  0.0  0.0      0     0 ?        S    mai28   0:00 [psimon]
+root         428  0.0  0.0      0     0 ?        S    mai28   0:00 [irq/28-mei_me]
+root         456  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-ttm]
+root         457  0.0  0.0      0     0 ?        S    mai28   0:00 [card1-crtc0]
+root         458  0.0  0.0      0     0 ?        S    mai28   0:00 [card1-crtc1]
+root         513  0.0  0.0      0     0 ?        S<   mai28   0:00 [spl_system_task]
+root         514  0.0  0.0      0     0 ?        S<   mai28   0:00 [spl_delay_taskq]
+root         515  0.0  0.0      0     0 ?        S<   mai28   0:00 [spl_dynamic_tas]
+root         516  0.0  0.0      0     0 ?        S<   mai28   0:00 [spl_kmem_cache]
+root         523  0.0  0.0      0     0 ?        S<   mai28   0:00 [zvol]
+root         524  0.0  0.0      0     0 ?        S    mai28   0:00 [arc_prune]
+root         525  0.0  0.0      0     0 ?        S    mai28   0:01 [arc_evict]
+root         526  0.0  0.0      0     0 ?        SN   mai28   0:01 [arc_reap]
+root         527  0.0  0.0      0     0 ?        S    mai28   0:00 [dbu_evict]
+root         528  0.0  0.0      0     0 ?        SN   mai28   0:01 [dbuf_evict]
+root         529  0.0  0.0      0     0 ?        SN   mai28   0:00 [z_vdev_file]
+root         530  0.0  0.0      0     0 ?        S    mai28   0:01 [l2arc_feed]
+root         550  0.0  0.0      0     0 ?        S    mai28   0:07 [jbd2/sda7-8]
+root         552  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-ext4-]
+systemd+     617  0.0  0.1  24292  7500 ?        Ss   mai28   0:05 /usr/lib/systemd/systemd-resolved
+systemd+     618  0.0  0.0  91220  4424 ?        Ssl  mai28   0:00 /usr/lib/systemd/systemd-timesyncd
+root         702  0.0  0.1 313872  7576 ?        Ssl  mai28   0:01 /usr/libexec/accounts-daemon
+avahi        704  0.0  0.0   8616  3976 ?        Ss   mai28   0:00 avahi-daemon: running [ipeuna.local]
+root         706  0.0  0.0   9432  2628 ?        Ss   mai28   0:00 /usr/sbin/cron -f -P
+message+     707  0.0  0.0  12000  5896 ?        Ss   mai28   0:03 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         713  0.0  0.0  82920  3648 ?        Ssl  mai28   0:02 /usr/sbin/irqbalance
+polkitd      720  0.0  0.1 317264 10764 ?        Ssl  mai28   0:02 /usr/lib/polkit-1/polkitd --no-debug
+root         721  0.0  0.1 313940  7352 ?        Ssl  mai28   0:00 /usr/libexec/power-profiles-daemon
+root         735  0.0  0.0  12296  4404 ?        Ss   mai28   0:00 /usr/sbin/smartd -n
+root         736  0.0  0.1 309872  6144 ?        Ssl  mai28   0:00 /usr/libexec/switcheroo-control
+root         737  0.0  0.0  18096  5660 ?        Ss   mai28   0:00 /usr/lib/systemd/systemd-logind
+root         738  0.0  0.1 425028  8728 ?        Ssl  mai28   0:03 /usr/sbin/thermald --systemd --dbus-enable --adaptive
+root         739  0.0  0.1 258692 10500 ?        Ssl  mai28   0:16 /usr/bin/touchegg --daemon
+root         742  0.0  0.1 469388 10600 ?        Ssl  mai28   0:10 /usr/libexec/udisks2/udisksd
+root         744  0.0  0.0 167660  3692 ?        Ssl  mai28   0:00 zed -F
+syslog       759  0.0  0.0 222508  4016 ?        Ssl  mai28   0:00 /usr/sbin/rsyslogd -n -iNONE
+avahi        786  0.0  0.0   8424   996 ?        S    mai28   0:00 avahi-daemon: chroot helper
+root         846  0.0  0.1 337396 11144 ?        Ssl  mai28   0:02 /usr/sbin/NetworkManager --no-daemon
+root         848  0.0  0.0  17384  3232 ?        Ss   mai28   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         893  0.0  0.1 318360  6584 ?        Ssl  mai28   0:00 /usr/sbin/ModemManager
+root         995  0.0  0.0      0     0 ?        S    mai28   0:00 [psimon]
+root        1000  0.0  0.1 304404  7212 ?        Ss   mai28   0:01 /usr/bin/python3 -m proton.vpn.daemon
+root        1012  0.0  0.1 380072  6344 ?        SLsl mai28   0:00 /usr/sbin/lightdm
+root        1016  0.0  0.2 1867184 15264 ?       Ssl  mai28   0:44 /usr/bin/containerd
+root        1029  0.7  1.2 650064 71856 tty7     Ssl+ mai28  11:45 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root        1033  0.0  0.0   8712  1680 tty1     Ss+  mai28   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+postgres    1041  0.0  0.1 225480  8540 ?        Ss   mai28   0:01 /usr/lib/postgresql/16/bin/postgres -D /var/lib/postgresql/16/main -c config_file=/etc/postgresql/16/main/postgresql.conf
+postgres    1047  0.0  0.0 225612  2596 ?        Ss   mai28   0:00 postgres: 16/main: checkpointer 
+postgres    1048  0.0  0.0 225636  2152 ?        Ss   mai28   0:00 postgres: 16/main: background writer 
+kernoops    1061  0.0  0.0  12744  2108 ?        Ss   mai28   0:01 /usr/sbin/kerneloops --test
+kernoops    1064  0.0  0.0  12744  2104 ?        Ss   mai28   0:01 /usr/sbin/kerneloops
+root        1090  0.0  0.2 1983232 16952 ?       Ssl  mai28   0:09 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+mysql       1153  0.5  0.3 2378288 20008 ?       Ssl  mai28   8:08 /usr/sbin/mysqld
+rtkit       1160  0.0  0.0  22940  3128 ?        SNsl mai28   0:00 /usr/libexec/rtkit-daemon
+root        1278  0.0  0.1 317224  6808 ?        Ssl  mai28   0:00 /usr/libexec/upowerd
+root        1500  0.0  0.1 236468  6204 ?        Sl   mai28   0:00 lightdm --session-child 13 20
+postgres    1517  0.0  0.0 225480  2128 ?        Ss   mai28   0:00 postgres: 16/main: walwriter 
+postgres    1518  0.0  0.0 227088  2832 ?        Ss   mai28   0:00 postgres: 16/main: autovacuum launcher 
+postgres    1519  0.0  0.0 227064  2552 ?        Ss   mai28   0:00 postgres: 16/main: logical replication launcher 
+orlando     1560  0.0  0.1  20656  7124 ?        Ss   mai28   0:00 /usr/lib/systemd/systemd --user
+orlando     1561  0.0  0.0  23160  1492 ?        S    mai28   0:00 (sd-pam)
+orlando     1570  0.0  0.1 117644 10292 ?        S<sl mai28   0:16 /usr/bin/pipewire
+orlando     1571  0.0  0.0  97744  3848 ?        Ssl  mai28   0:00 /usr/bin/pipewire -c filter-chain.conf
+orlando     1572  0.0  0.2 407376 11884 ?        S<sl mai28   0:01 /usr/bin/wireplumber
+orlando     1574  0.0  0.2 125404 15560 ?        S<sl mai28   0:18 /usr/bin/pipewire-pulse
+orlando     1575  0.0  0.1 390616  9528 ?        SLsl mai28   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+orlando     1576  0.0  0.0  10708  5628 ?        Ss   mai28   0:03 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+orlando     1601  0.0  0.2 625516 11852 ?        Ssl  mai28   0:01 /usr/lib/x86_64-linux-gnu/cinnamon-session-binary --session cinnamon
+orlando     1812  0.0  0.3 451888 18592 ?        Sl   mai28   0:02 /usr/bin/csd-housekeeping
+orlando     1813  0.0  0.3 451672 18372 ?        Sl   mai28   0:03 /usr/bin/csd-keyboard
+orlando     1814  0.0  0.0 303796  5180 ?        Sl   mai28   0:00 /usr/bin/csd-screensaver-proxy
+orlando     1815  0.0  0.1 318012  8388 ?        Sl   mai28   0:00 /usr/bin/csd-print-notifications
+orlando     1816  0.0  0.0 305216  5564 ?        Sl   mai28   0:00 /usr/bin/csd-a11y-settings
+orlando     1817  0.0  0.3 518904 18568 ?        Sl   mai28   0:00 /usr/bin/csd-background
+orlando     1818  0.0  0.3 452308 17716 ?        Sl   mai28   0:01 /usr/bin/csd-xsettings
+orlando     1821  0.0  0.3 596144 19328 ?        Sl   mai28   0:00 /usr/bin/csd-media-keys
+orlando     1823  0.0  0.1 383112  6644 ?        Sl   mai28   0:00 /usr/libexec/at-spi-bus-launcher --launch-immediately
+orlando     1830  0.0  0.3 525968 19024 ?        Sl   mai28   0:00 /usr/bin/csd-automount
+orlando     1832  0.0  0.0 304220  5552 ?        Sl   mai28   0:00 /usr/bin/csd-settings-remap
+orlando     1840  0.0  0.3 385712 17964 ?        Sl   mai28   0:00 /usr/bin/csd-clipboard
+orlando     1846  0.0  0.3 540152 18900 ?        Sl   mai28   0:00 /usr/bin/csd-color
+orlando     1847  0.0  0.0   9692  4512 ?        S    mai28   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus_0
+orlando     1848  0.0  0.3 378604 18400 ?        Sl   mai28   0:00 /usr/bin/csd-wacom
+orlando     1849  0.0  0.3 600652 19256 ?        Sl   mai28   0:01 /usr/bin/csd-power
+orlando     1851  0.0  0.0 230484  5788 ?        Ssl  mai28   0:00 /usr/libexec/dconf-service
+orlando     1865  0.0  0.1 416420 11392 ?        Sl   mai28   0:00 /usr/libexec/csd-printer
+orlando     1885  0.0  0.1 314640  6932 ?        Ssl  mai28   0:00 /usr/libexec/gvfsd
+orlando     1899  0.0  0.1 460172  6024 ?        Sl   mai28   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+orlando     1916  0.0  0.1 236148  6912 ?        Sl   mai28   0:02 /usr/libexec/at-spi2-registryd --use-gnome-session
+colord      1929  0.0  0.1 321744  8544 ?        Ssl  mai28   0:00 /usr/libexec/colord
+orlando     1932  0.0  0.1 463804  9364 ?        Ssl  mai28   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+orlando     1938  0.0  0.1 389560  6192 ?        Ssl  mai28   0:02 /usr/libexec/gvfs-afc-volume-monitor
+orlando     1944  0.0  0.1 309952  5996 ?        Ssl  mai28   0:00 /usr/libexec/gvfs-goa-volume-monitor
+orlando     1952  0.0  0.2 546908 11924 ?        Sl   mai28   0:00 /usr/libexec/goa-daemon
+orlando     1966  0.0  0.4 620984 27020 ?        Sl   mai28   0:02 cinnamon-launcher
+orlando     1970  0.0  0.1 389604  6948 ?        Sl   mai28   0:00 /usr/libexec/goa-identity-service
+orlando     1976  0.0  0.1 310912  6188 ?        Ssl  mai28   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+orlando     1982  0.0  0.1 309944  6264 ?        Ssl  mai28   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+orlando     1990  3.0  2.1 4363896 124672 ?      Sl   mai28  45:50 cinnamon --replace
+orlando     2020  0.0  0.3 451672 17956 ?        Sl   mai28   0:00 /usr/lib/x86_64-linux-gnu/xapps/xapp-sn-watcher
+orlando     2044  0.0  0.0 384176  5824 ?        Sl   mai28   0:00 /usr/libexec/geoclue-2.0/demos/agent
+orlando     2051  0.0  0.3 555976 22252 ?        Sl   mai28   0:01 /usr/bin/python3 /usr/bin/blueman-applet
+orlando     2052  0.0  0.6 1191856 35544 ?       Sl   mai28   0:04 /usr/bin/nemo-desktop
+orlando     2054  0.0  0.4 471460 25400 ?        Sl   mai28   0:00 cinnamon-killer-daemon
+orlando     2055  0.0  0.4 827780 24408 ?        Sl   mai28   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+orlando     2127  0.0  0.0  49072  5120 ?        Ss   mai28   0:00 /usr/libexec/bluetooth/obexd
+orlando     2140  0.0  0.2 1279892 13232 ?       Ssl  mai28   0:00 /usr/libexec/evolution-source-registry
+orlando     2159  0.0  0.1 891440 11260 ?        Ssl  mai28   0:00 /usr/libexec/evolution-calendar-factory
+orlando     2209  0.0  0.1 752248 10552 ?        Ssl  mai28   0:00 /usr/libexec/evolution-addressbook-factory
+orlando     2271  0.0  0.1 536348  8304 ?        Sl   mai28   0:00 /usr/libexec/gvfsd-trash --spawner :1.32 /org/gtk/gvfs/exec_spaw/0
+orlando     2284  0.0  0.1 239400  8676 ?        Ssl  mai28   0:01 /usr/libexec/gvfsd-metadata
+orlando     2316  0.0  2.5 1167148 147568 ?      Sl   mai28   0:06 mintUpdate
+orlando     2368  0.0  0.2  65048 13672 ?        S    mai28   0:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+orlando     2375  0.5  0.4 495612 28828 ?        Sl   mai28   7:49 mintreport-tray
+root        2664  0.0  0.2 623296 15084 ?        Ssl  mai28   0:04 /usr/libexec/fwupd/fwupd
+orlando     2971  0.0  0.0   9948  2144 ?        S    mai28   0:00 /bin/bash /usr/bin/brave-browser-stable
+orlando     2976  0.0  0.0   8436  1796 ?        S    mai28   0:00 cat
+orlando     2977  0.0  0.0   8436  1840 ?        S    mai28   0:00 cat
+orlando     2978  3.3  5.5 51627260 328724 ?     SLl  mai28  46:30 /opt/brave.com/brave/brave
+orlando     2980  0.0  0.0 50354760 2432 ?       Sl   mai28   0:00 /opt/brave.com/brave/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/orlando/.config/BraveSoftware/Brave-Browser/Crash Reports --metrics-dir=/home/orlando/.config/BraveSoftware/Brave-Browser --url=https://cr.brave.com --annotation=lsb-release=Linux Mint 22.2 --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=148.1.90.124 --initial-client-fd=5 --shared-client-connection
+orlando     2982  0.0  0.0 50345524 2076 ?       Sl   mai28   0:00 /opt/brave.com/brave/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/orlando/.config/BraveSoftware/Brave-Browser/Crash Reports --url=https://cr.brave.com --annotation=lsb-release=Linux Mint 22.2 --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=148.1.90.124 --initial-client-fd=4 --shared-client-connection
+orlando     2988  0.0  0.3 50796676 23416 ?      S    mai28   0:00 /opt/brave.com/brave/brave --type=zygote --no-zygote-sandbox --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable
+orlando     2989  0.0  0.4 50796664 25416 ?      S    mai28   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable
+orlando     2991  0.0  0.1 50796692 6424 ?       S    mai28   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable
+orlando     3021  0.1  1.3 50800996 77808 ?      Sl   mai28   2:37 /opt/brave.com/brave/brave --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16648799115891099289,790644277978348390,524288 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190708989122997041
+orlando     3031  0.0  0.6 50863628 39400 ?      Sl   mai28   0:08 /opt/brave.com/brave/brave --type=utility --utility-sub-type=storage.mojom.StorageService --lang=pt-BR --service-sandbox-type=utility --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8556915061781856096,13263098115211255616,524288 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190708990060038890
+root        3194  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/R-uas]
+orlando     3214  0.0  0.1 843272 11688 ?        Ssl  mai28   0:03 /usr/libexec/xdg-desktop-portal
+orlando     3235  0.0  0.0 309628  5872 ?        Ssl  mai28   0:00 /usr/libexec/xdg-permission-store
+orlando     3240  0.0  0.1 610816  6724 ?        Ssl  mai28   0:00 /usr/libexec/xdg-document-portal
+root        3246  0.0  0.0   2704  1908 ?        Ss   mai28   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+orlando     3249  0.0  0.3 452384 19372 ?        Ssl  mai28   0:01 /usr/libexec/xdg-desktop-portal-xapp
+orlando     3258  0.0  0.6 1189760 38924 ?       Ssl  mai28   0:13 /usr/libexec/xdg-desktop-portal-gtk
+orlando     3562  0.0  1.9 1518549616 114764 ?   Sl   mai28   1:05 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=21 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=5426713709 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12236265888311336664,12398714434362998397,2097152 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709005989750323
+orlando     3572  0.0  0.7 50875872 41992 ?      Sl   mai28   0:40 /opt/brave.com/brave/brave --type=utility --utility-sub-type=audio.mojom.AudioService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,9431760408174408469,4057661604623378450,524288 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709006926792172
+orlando     3771  0.0  0.0   8436  2956 ?        S    mai28   0:00 /usr/bin/ssh-agent -D -a /run/user/1000/keyring/.ssh
+orlando     3929  8.3 15.0 1526483212 886128 ?   Sl   mai28 115:50 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=34 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=5479183952 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15173725073091842190,6982190138814681599,2097152 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709018171294360
+orlando     4114  0.0  0.1 463004  7796 ?        Sl   mai28   0:00 /usr/libexec/gvfsd-network --spawner :1.32 /org/gtk/gvfs/exec_spaw/1
+orlando     4123  0.0  0.1 390912  7276 ?        Sl   mai28   0:00 /usr/libexec/gvfsd-dnssd --spawner :1.32 /org/gtk/gvfs/exec_spaw/2
+root        9789  0.0  0.0      0     0 ?        I<   mai28   0:00 [kworker/u9:2]
+orlando    13796  0.0  0.1 320424  7364 ?        Sl   mai28   0:00 /usr/libexec/gvfsd-http --spawner :1.32 /org/gtk/gvfs/exec_spaw/5
+root       15652  0.0  0.0      0     0 ?        I    mai28   0:08 [kworker/2:2-mm_percpu_wq]
+root       18619  0.0  0.0      0     0 ?        I    mai28   0:08 [kworker/3:0-mm_percpu_wq]
+orlando    18969  0.0  0.9 948708 57232 ?        Sl   mai28   0:42 /usr/bin/nemo
+orlando    28820  0.0  4.0 1520515524 239488 ?   Sl   mai28   0:57 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=160 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=21209758203 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11846680584106095965,12666439437162594478,2097152 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709136238567334
+orlando    30536  1.6  2.0 51195860 119156 ?     Sl   mai28  18:21 /opt/brave.com/brave/brave --type=gpu-process --ozone-platform=x11 --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --change-stack-guard-on-fork=enable --gpu-preferences=UAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAYAAAAAAAAABgAAAAAAAAAAQAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --shared-files --metrics-shmem-handle=4,i,1040197765500498362,8020999686303716348,262144 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709148420111371
+orlando    32291  0.0  0.7 543800 43972 ?        Ssl  mai28   0:00 /usr/libexec/gnome-terminal-server
+orlando    32299  0.0  0.0  11692  5724 pts/0    Ss   mai28   0:00 bash
+root       33552  0.0  0.0      0     0 ?        I    mai28   0:11 [kworker/1:0-i915-unordered]
+root       45654  0.0  0.2  38528 12048 ?        Ss   00:00   0:00 /usr/sbin/cupsd -l
+cups-br+   45657  0.0  0.3 268760 19792 ?        Ssl  00:00   0:00 /usr/sbin/cups-browsed
+root       50338  0.0  0.0      0     0 ?        I    12:39   0:00 [kworker/u8:1-flush-8:0]
+root       50837  0.0  0.0      0     0 ?        I    13:52   0:00 [kworker/u8:3-events_power_efficient]
+root       50955  0.0  0.0      0     0 ?        I    14:09   0:00 [kworker/0:2-events]
+root       51171  0.0  0.0      0     0 ?        I    14:24   0:00 [kworker/2:0-cgroup_release]
+root       51359  0.0  0.0      0     0 ?        I    14:44   0:00 [kworker/u8:0-events_unbound]
+root       51395  0.0  0.0      0     0 ?        I    14:49   0:00 [kworker/1:1-cgroup_free]
+root       51422  0.0  0.0      0     0 ?        I    14:54   0:00 [kworker/3:1-cgroup_free]
+root       51443  0.0  0.0      0     0 ?        I    14:59   0:00 [kworker/0:0-cgroup_free]
+orlando    51446  0.1  1.9 1520470624 116856 ?   Sl   15:00   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=281 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=88620004150 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14628313535161200875,15856883187212923869,2097152 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709249620631063
+orlando    51474  0.0  1.1 1518487960 65420 ?    Sl   15:03   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=2980 --enable-crash-reporter=c0afe8e4-b931-4d54-9db7-4f684b76c361, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=282 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=88789694313 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13397489603281442432,13116798817996063639,2097152 --field-trial-handle=3,i,9151720187234306486,7098738700821133648,262144 --variations-seed-version=main@6a6df1ae3f07c0868ac0a9df99045d8b740be3c6 --pseudonymization-salt-handle=7,i,11143604038706147489,5497028352961012966,4 --trace-process-track-uuid=3190709250557672912
+root       51502  0.0  0.0      0     0 ?        I    15:04   0:00 [kworker/2:1]
+root       52205  0.0  0.3 375784 21292 ?        Ssl  15:05   0:00 /usr/libexec/packagekitd
+orlando    52232  1.3  2.8 1212282720 165296 ?   Sl   15:05   0:02 /usr/lib/github-desktop/github-desktop
+orlando    52237  0.0  0.8 33807744 50884 ?      S    15:05   0:00 /usr/lib/github-desktop/github-desktop --type=zygote --no-zygote-sandbox
+orlando    52238  0.0  0.8 33807732 50248 ?      S    15:05   0:00 /usr/lib/github-desktop/github-desktop --type=zygote
+orlando    52240  0.0  0.1 33807732 11180 ?      S    15:05   0:00 /usr/lib/github-desktop/github-desktop --type=zygote
+orlando    52275  1.5  2.5 34160892 151332 ?     Sl   15:05   0:02 /usr/lib/github-desktop/github-desktop --type=gpu-process --enable-crash-reporter=2c934605-c599-4d94-b33d-a98733d85bd0,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --gpu-preferences=UAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --shared-files --field-trial-handle=3,i,7463791343572477574,17974941895978856961,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+root       52288  0.0  0.0      0     0 ?        I    15:05   0:00 [kworker/u8:2-events_power_efficient]
+orlando    52289  0.1  1.2 33857776 72520 ?      Sl   15:05   0:00 /usr/lib/github-desktop/github-desktop --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --enable-crash-reporter=2c934605-c599-4d94-b33d-a98733d85bd0,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7463791343572477574,17974941895978856961,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+orlando    52299  3.2  3.0 1212114904 179860 ?   SLl  15:05   0:05 /usr/lib/github-desktop/github-desktop --type=renderer --enable-crash-reporter=2c934605-c599-4d94-b33d-a98733d85bd0,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --app-path=/usr/lib/github-desktop/resources/app --no-sandbox --no-zygote --disable-blink-features=Auxclick --lang=pt-BR --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1779989024976464 --launch-time-ticks=88900978714 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7463791343572477574,17974941895978856961,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+orlando    53608  0.0  0.0  13732  4764 pts/0    R+   15:08   0:00 ps aux
