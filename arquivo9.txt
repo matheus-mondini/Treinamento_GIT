@@ -1,0 +1,348 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  22968 14032 ?        Ss   14:07   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    14:07   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    14:07   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-rcu_g]
+root           5  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-rcu_p]
+root           6  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-slub_]
+root           7  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/0:0H-events_highpri]
+root          10  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/0:1-events]
+root          12  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-mm_pe]
+root          13  0.0  0.0      0     0 ?        I    14:07   0:00 [rcu_tasks_kthread]
+root          14  0.0  0.0      0     0 ?        I    14:07   0:00 [rcu_tasks_rude_kthread]
+root          15  0.0  0.0      0     0 ?        I    14:07   0:00 [rcu_tasks_trace_kthread]
+root          16  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/0]
+root          17  0.0  0.0      0     0 ?        I    14:07   0:00 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/0]
+root          20  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/0]
+root          21  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/1]
+root          22  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/1]
+root          23  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/1]
+root          24  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/1]
+root          26  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/1:0H-events_highpri]
+root          27  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/2]
+root          28  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/2]
+root          29  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/2]
+root          30  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/2]
+root          32  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/2:0H-events_highpri]
+root          33  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/3]
+root          34  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/3]
+root          35  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/3]
+root          36  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/3]
+root          38  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/3:0H-events_highpri]
+root          39  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/4]
+root          40  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/4]
+root          41  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/4]
+root          42  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/4]
+root          44  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/4:0H-events_highpri]
+root          45  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/5]
+root          46  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/5]
+root          47  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/5]
+root          48  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/5]
+root          50  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/5:0H-events_highpri]
+root          51  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/6]
+root          52  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/6]
+root          53  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/6]
+root          54  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/6]
+root          55  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/6:0-mm_percpu_wq]
+root          56  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/6:0H-events_highpri]
+root          57  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/7]
+root          58  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/7]
+root          59  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/7]
+root          60  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/7]
+root          62  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/7:0H-events_highpri]
+root          63  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/8]
+root          64  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/8]
+root          65  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/8]
+root          66  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/8]
+root          68  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/8:0H-events_highpri]
+root          69  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/9]
+root          70  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/9]
+root          71  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/9]
+root          72  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/9]
+root          73  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/9:0-i915-unordered]
+root          74  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/9:0H-events_highpri]
+root          75  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/10]
+root          76  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/10]
+root          77  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/10]
+root          78  0.0  0.0      0     0 ?        S    14:07   0:00 [ksoftirqd/10]
+root          79  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/10:0-events]
+root          80  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/10:0H-events_highpri]
+root          81  0.0  0.0      0     0 ?        S    14:07   0:00 [cpuhp/11]
+root          82  0.0  0.0      0     0 ?        S    14:07   0:00 [idle_inject/11]
+root          83  0.0  0.0      0     0 ?        S    14:07   0:00 [migration/11]
+root          84  0.0  0.0      0     0 ?        S    14:07   0:01 [ksoftirqd/11]
+root          86  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/11:0H-events_highpri]
+root          87  0.0  0.0      0     0 ?        S    14:07   0:00 [kdevtmpfs]
+root          88  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-inet_]
+root          89  0.0  0.0      0     0 ?        S    14:07   0:00 [kauditd]
+root          90  0.0  0.0      0     0 ?        S    14:07   0:00 [khungtaskd]
+root          91  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/u24:1-events_unbound]
+root          92  0.0  0.0      0     0 ?        S    14:07   0:00 [oom_reaper]
+root          93  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-write]
+root          94  0.0  0.0      0     0 ?        S    14:07   0:00 [kcompactd0]
+root          95  0.0  0.0      0     0 ?        SN   14:07   0:00 [ksmd]
+root          96  0.0  0.0      0     0 ?        SN   14:07   0:00 [khugepaged]
+root          97  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-kinte]
+root          98  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-kbloc]
+root          99  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-blkcg]
+root         100  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/u24:2-events_power_efficient]
+root         101  0.0  0.0      0     0 ?        S    14:07   0:00 [irq/9-acpi]
+root         103  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-tpm_d]
+root         104  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-ata_s]
+root         105  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-md]
+root         106  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-md_bi]
+root         107  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-edac-]
+root         108  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-devfr]
+root         109  0.0  0.0      0     0 ?        S    14:07   0:00 [watchdogd]
+root         110  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/1:1-mm_percpu_wq]
+root         111  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-quota]
+root         112  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/0:1H-kblockd]
+root         113  0.0  0.0      0     0 ?        S    14:07   0:00 [kswapd0]
+root         114  0.0  0.0      0     0 ?        S    14:07   0:00 [ecryptfs-kthread]
+root         116  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-kthro]
+root         117  0.1  0.0      0     0 ?        I    14:07   0:02 [kworker/11:1-events]
+root         118  0.0  0.0      0     0 ?        S    14:07   0:00 [irq/120-pciehp]
+root         119  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-acpi_]
+root         120  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-mld]
+root         121  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-ipv6_]
+root         123  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/3:1-events]
+root         129  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-kstrp]
+root         130  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/2:1-i915-unordered]
+root         131  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/7:1-mm_percpu_wq]
+root         133  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/8:1-events]
+root         135  0.0  0.0      0     0 ?        D<   14:07   0:01 [kworker/u25:0+i915_flip]
+root         140  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-crypt]
+root         152  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-charg]
+root         173  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/9:1-events]
+root         180  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/7:1H-kblockd]
+root         183  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/8:1H-kblockd]
+root         194  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/1:1H-kblockd]
+root         195  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/3:1H-events_highpri]
+root         197  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/4:1H-kblockd]
+root         221  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/5:1H-kblockd]
+root         222  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/11:1H-kblockd]
+root         223  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/6:1H-kblockd]
+root         224  0.1  0.0      0     0 ?        I<   14:07   0:02 [kworker/9:1H-kblockd]
+root         226  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/5:2-mm_percpu_wq]
+root         227  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/2:1H-events_highpri]
+root         228  0.1  0.0      0     0 ?        I<   14:07   0:03 [kworker/10:1H-kblockd]
+root         235  0.0  0.0      0     0 ?        S    14:07   0:00 [scsi_eh_0]
+root         236  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-scsi_]
+root         237  0.0  0.0      0     0 ?        S    14:07   0:00 [scsi_eh_1]
+root         238  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-scsi_]
+root         239  0.0  0.0      0     0 ?        S    14:07   0:00 [scsi_eh_2]
+root         240  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-scsi_]
+root         241  0.0  0.0      0     0 ?        S    14:07   0:00 [scsi_eh_3]
+root         242  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-scsi_]
+root         247  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/2:3-cgroup_free]
+root         252  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/3:2-cgroup_free]
+root         266  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/4:2-events]
+root         277  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-raid5]
+root         336  0.0  0.0      0     0 ?        S    14:07   0:00 [jbd2/sda1-8]
+root         337  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-ext4-]
+root         393  0.0  0.1  50604 16544 ?        S<s  14:07   0:00 /usr/lib/systemd/systemd-journald
+root         447  0.0  0.0  30136  8296 ?        Ss   14:07   0:00 /usr/lib/systemd/systemd-udevd
+root         452  0.0  0.0      0     0 ?        S    14:07   0:00 [psimon]
+root         532  0.0  0.0      0     0 ?        S    14:07   0:00 [irq/124-mei_me]
+root         571  0.0  0.0      0     0 ?        I<   14:08   0:00 [kworker/R-led_w]
+root         600  0.0  0.0      0     0 ?        I<   14:08   0:00 [kworker/R-ttm]
+root         601  0.0  0.0      0     0 ?        S    14:08   0:00 [card1-crtc0]
+root         602  0.0  0.0      0     0 ?        S    14:08   0:00 [card1-crtc1]
+root         675  0.0  0.0      0     0 ?        S<   14:08   0:00 [spl_system_task]
+root         676  0.0  0.0      0     0 ?        S<   14:08   0:00 [spl_delay_taskq]
+root         677  0.0  0.0      0     0 ?        S<   14:08   0:00 [spl_dynamic_tas]
+root         678  0.0  0.0      0     0 ?        S<   14:08   0:00 [spl_kmem_cache]
+root         689  0.0  0.0      0     0 ?        S    14:08   0:00 [jbd2/sda4-8]
+root         690  0.0  0.0      0     0 ?        I<   14:08   0:00 [kworker/R-ext4-]
+root         694  0.0  0.0      0     0 ?        S<   14:08   0:00 [zvol]
+root         695  0.0  0.0      0     0 ?        S    14:08   0:00 [arc_prune]
+root         696  0.0  0.0      0     0 ?        S    14:08   0:00 [arc_evict]
+root         697  0.0  0.0      0     0 ?        SN   14:08   0:00 [arc_reap]
+root         698  0.0  0.0      0     0 ?        S    14:08   0:00 [dbu_evict]
+root         699  0.0  0.0      0     0 ?        SN   14:08   0:00 [dbuf_evict]
+root         709  0.0  0.0      0     0 ?        SN   14:08   0:00 [z_vdev_file]
+root         716  0.0  0.0      0     0 ?        S    14:08   0:00 [l2arc_feed]
+systemd+     867  0.0  0.0  22372 14144 ?        Ss   14:08   0:00 /usr/lib/systemd/systemd-resolved
+systemd+     868  0.0  0.0  91220  8016 ?        Ssl  14:08   0:00 /usr/lib/systemd/systemd-timesyncd
+root         869  0.0  0.0      0     0 ?        I    14:08   0:00 [kworker/10:3-cgroup_free]
+root         876  0.0  0.0 313872  8532 ?        Ssl  14:08   0:00 /usr/libexec/accounts-daemon
+avahi        878  0.0  0.0   8612  4512 ?        Ss   14:08   0:00 avahi-daemon: running [rioclaro.local]
+root         880  0.0  0.0   9432  2848 ?        Ss   14:08   0:00 /usr/sbin/cron -f -P
+message+     881  0.0  0.0  11096  6748 ?        Ss   14:08   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         887  0.0  0.0  82920  4116 ?        Ssl  14:08   0:00 /usr/sbin/irqbalance
+polkitd      908  0.0  0.0 310836 10964 ?        Ssl  14:08   0:00 /usr/lib/polkit-1/polkitd --no-debug
+root         911  0.0  0.0  12296  6664 ?        Ss   14:08   0:00 /usr/sbin/smartd -n
+root         912  0.0  0.0 309872  6976 ?        Ssl  14:08   0:00 /usr/libexec/switcheroo-control
+root         913  0.0  0.0  18096  9136 ?        Ss   14:08   0:00 /usr/lib/systemd/systemd-logind
+root         914  0.0  0.0 425028 11536 ?        Ssl  14:08   0:00 /usr/sbin/thermald --systemd --dbus-enable --adaptive
+root         915  0.0  0.0 258696 14876 ?        Ssl  14:08   0:00 /usr/bin/touchegg --daemon
+root         917  0.0  0.0 469252 14596 ?        Ssl  14:08   0:00 /usr/libexec/udisks2/udisksd
+root         920  0.0  0.0 102124  5624 ?        Ssl  14:08   0:00 zed -F
+avahi        926  0.0  0.0   8424  1516 ?        S    14:08   0:00 avahi-daemon: chroot helper
+syslog       971  0.0  0.0 222508  6472 ?        Ssl  14:08   0:00 /usr/sbin/rsyslogd -n -iNONE
+root        1078  0.0  0.1 337088 20020 ?        Ssl  14:08   0:00 /usr/sbin/NetworkManager --no-daemon
+root        1079  0.0  0.0  17384  6396 ?        Ss   14:08   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root        1103  0.0  0.0 318360 12712 ?        Ssl  14:08   0:00 /usr/sbin/ModemManager
+root        1264  0.0  0.0  38092 11864 ?        Ss   14:08   0:00 /usr/sbin/cupsd -l
+root        1274  0.0  0.0 380068  7716 ?        SLsl 14:08   0:00 /usr/sbin/lightdm
+root        1304  1.0  0.8 872564 143716 tty7    Ssl+ 14:08   0:23 /usr/lib/xorg/Xorg -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root        1309  0.0  0.0   8712  1996 tty1     Ss+  14:08   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+root        1312  0.0  0.0      0     0 ?        I    14:08   0:00 [kworker/4:3-cgroup_free]
+postgres    1313  0.0  0.1 225472 31076 ?        Ss   14:08   0:00 /usr/lib/postgresql/16/bin/postgres -D /var/lib/postgresql/16/main -c config_file=/etc/postgresql/16/main/postgresql.conf
+root        1322  0.0  0.0   7068  5312 ?        Ss   14:08   0:00 /usr/sbin/apache2 -k start
+www-data    1324  0.0  0.0 1999648 5796 ?        Sl   14:08   0:00 /usr/sbin/apache2 -k start
+www-data    1325  0.0  0.0 1999648 5796 ?        Sl   14:08   0:00 /usr/sbin/apache2 -k start
+postgres    1384  0.0  0.0 225604  8940 ?        Ss   14:08   0:00 postgres: 16/main: checkpointer 
+postgres    1385  0.0  0.0 225628  7556 ?        Ss   14:08   0:00 postgres: 16/main: background writer 
+postgres    1387  0.0  0.0 225472 10376 ?        Ss   14:08   0:00 postgres: 16/main: walwriter 
+postgres    1388  0.0  0.0 227080  8732 ?        Ss   14:08   0:00 postgres: 16/main: autovacuum launcher 
+postgres    1389  0.0  0.0 227056  8052 ?        Ss   14:08   0:00 postgres: 16/main: logical replication launcher 
+root        1673  0.0  0.0      0     0 ?        I<   14:08   0:00 [kworker/R-iprt-]
+root        1674  0.0  0.0      0     0 ?        S    14:08   0:00 [iprt-VBoxTscThread]
+cups-br+    1688  0.0  0.1 268492 20200 ?        Ssl  14:08   0:00 /usr/sbin/cups-browsed
+kernoops    1693  0.0  0.0  12744  2544 ?        Ss   14:08   0:00 /usr/sbin/kerneloops --test
+kernoops    1696  0.0  0.0  12744  2464 ?        Ss   14:08   0:00 /usr/sbin/kerneloops
+root        1747  0.0  0.0      0     0 ?        S    14:08   0:00 [psimon]
+rtkit       1777  0.0  0.0  22940  3552 ?        SNsl 14:08   0:00 /usr/libexec/rtkit-daemon
+root        1848  0.0  0.0 317368  9816 ?        Ssl  14:08   0:00 /usr/libexec/upowerd
+root        1859  0.0  0.0 236468  9576 ?        Sl   14:08   0:00 lightdm --session-child 13 20
+root        1871  0.0  0.0      0     0 ?        I    14:08   0:00 [kworker/1:2-mm_percpu_wq]
+orlando     1883  0.0  0.0  20532 11772 ?        Ss   14:10   0:00 /usr/lib/systemd/systemd --user
+orlando     1884  0.0  0.0  23156  3768 ?        S    14:10   0:00 (sd-pam)
+orlando     1893  0.0  0.0 114952 13688 ?        S<sl 14:10   0:00 /usr/bin/pipewire
+orlando     1894  0.0  0.0  97744  6056 ?        Ssl  14:10   0:00 /usr/bin/pipewire -c filter-chain.conf
+orlando     1896  0.0  0.1 407380 19604 ?        S<sl 14:10   0:00 /usr/bin/wireplumber
+orlando     1897  0.0  0.0 111708 13256 ?        S<sl 14:10   0:00 /usr/bin/pipewire-pulse
+orlando     1898  0.0  0.0 316892 10772 ?        SLsl 14:10   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+orlando     1903  0.0  0.0  10504  6288 ?        Ss   14:10   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+orlando     1926  0.0  0.0 477884 15420 ?        Ssl  14:10   0:00 /usr/lib/x86_64-linux-gnu/cinnamon-session-binary --session cinnamon
+orlando     2134  0.0  0.0 303796  5892 ?        Sl   14:10   0:00 /usr/bin/csd-screensaver-proxy
+orlando     2135  0.0  0.0 304212  6468 ?        Sl   14:10   0:00 /usr/bin/csd-settings-remap
+orlando     2137  0.0  0.0 305208  6628 ?        Sl   14:10   0:00 /usr/bin/csd-a11y-settings
+orlando     2138  0.0  0.0 318008 11140 ?        Sl   14:10   0:00 /usr/bin/csd-print-notifications
+orlando     2139  0.0  0.1 526304 27784 ?        Sl   14:10   0:00 /usr/bin/csd-color
+orlando     2140  0.0  0.1 376852 25940 ?        Sl   14:10   0:00 /usr/bin/csd-housekeeping
+orlando     2141  0.0  0.1 450756 26108 ?        Sl   14:10   0:00 /usr/bin/csd-automount
+orlando     2142  0.0  0.1 380380 29616 ?        Sl   14:10   0:00 /usr/bin/csd-xsettings
+orlando     2146  0.0  0.2 677132 35408 ?        Sl   14:10   0:00 /usr/bin/csd-power
+orlando     2147  0.0  0.1 376612 26400 ?        Sl   14:10   0:00 /usr/bin/csd-keyboard
+orlando     2148  0.0  0.0 383104  8372 ?        Sl   14:10   0:00 /usr/libexec/at-spi-bus-launcher --launch-immediately
+orlando     2149  0.0  0.1 302636 25096 ?        Sl   14:10   0:00 /usr/bin/csd-clipboard
+orlando     2150  0.0  0.2 443644 35568 ?        Sl   14:10   0:00 /usr/bin/csd-background
+orlando     2151  0.0  0.1 594848 28808 ?        Sl   14:10   0:00 /usr/bin/csd-media-keys
+orlando     2156  0.0  0.1 377316 26240 ?        Sl   14:10   0:00 /usr/bin/csd-wacom
+orlando     2158  0.0  0.0   9560  5336 ?        S    14:10   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus_0
+orlando     2167  0.0  0.0 230372  6144 ?        Ssl  14:10   0:00 /usr/libexec/dconf-service
+orlando     2180  0.0  0.0 416420 15244 ?        Sl   14:10   0:00 /usr/libexec/csd-printer
+orlando     2213  0.0  0.0 314620  8444 ?        Ssl  14:10   0:00 /usr/libexec/gvfsd
+orlando     2219  0.0  0.0 460172  7744 ?        Sl   14:10   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+orlando     2234  0.0  0.0 236168  8240 ?        Sl   14:10   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+orlando     2246  0.0  0.0 389860 10936 ?        Ssl  14:10   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+colord      2248  0.0  0.1 321736 16556 ?        Ssl  14:10   0:00 /usr/libexec/colord
+orlando     2259  0.0  0.0 309944  6808 ?        Ssl  14:10   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+orlando     2267  0.0  0.0 310912  7320 ?        Ssl  14:10   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+orlando     2273  0.0  0.0 389560  8364 ?        Ssl  14:10   0:00 /usr/libexec/gvfs-afc-volume-monitor
+orlando     2279  0.0  0.0 309952  6860 ?        Ssl  14:10   0:00 /usr/libexec/gvfs-goa-volume-monitor
+orlando     2291  0.0  0.1 547324 24904 ?        Sl   14:10   0:00 /usr/libexec/goa-daemon
+orlando     2300  0.0  0.0 389604  9908 ?        Sl   14:10   0:00 /usr/libexec/goa-identity-service
+orlando     2318  0.0  0.2 542836 41820 ?        Sl   14:10   0:00 cinnamon-launcher
+orlando     2325  2.6  1.5 4760916 246984 ?      Sl   14:10   0:54 cinnamon --replace
+orlando     2373  0.0  0.1 376636 25404 ?        Sl   14:10   0:00 /usr/lib/x86_64-linux-gnu/xapps/xapp-sn-watcher
+orlando     2389  0.0  0.4 825468 65596 ?        Sl   14:10   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+orlando     2390  0.0  0.0 310444  6736 ?        Sl   14:10   0:00 /usr/libexec/geoclue-2.0/demos/agent
+orlando     2395  0.0  0.4 1181392 67068 ?       Sl   14:10   0:00 /usr/bin/nemo-desktop
+orlando     2398  0.0  0.3 626560 52712 ?        Sl   14:10   0:00 /usr/bin/nm-applet
+orlando     2399  0.0  0.3 559304 60688 ?        Sl   14:10   0:00 /usr/bin/python3 /usr/bin/blueman-applet
+orlando     2400  0.0  0.1 302376 25376 ?        Sl   14:10   0:00 /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1
+orlando     2401  0.0  0.2 393224 38980 ?        Sl   14:10   0:00 cinnamon-killer-daemon
+orlando     2463  0.0  0.0  49072  8392 ?        Ss   14:10   0:00 /usr/libexec/bluetooth/obexd
+root        2465  0.0  0.0      0     0 ?        I<   14:10   0:00 [kworker/u25:1]
+orlando     2505  0.0  0.2 595972 43396 ?        Ssl  14:10   0:00 /usr/libexec/evolution-source-registry
+orlando     2535  0.0  0.1 891384 25272 ?        Ssl  14:10   0:00 /usr/libexec/evolution-calendar-factory
+orlando     2580  0.0  0.1 752380 30864 ?        Ssl  14:10   0:00 /usr/libexec/evolution-addressbook-factory
+orlando     2624  0.0  0.0 536216  9612 ?        Sl   14:10   0:00 /usr/libexec/gvfsd-trash --spawner :1.32 /org/gtk/gvfs/exec_spaw/0
+orlando     2636  0.0  0.0 236952  7364 ?        Ssl  14:10   0:00 /usr/libexec/gvfsd-metadata
+orlando     2683  0.0  0.2  64732 37352 ?        S    14:10   0:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+orlando     2705  0.3  0.3 484416 52076 ?        Sl   14:10   0:07 mintreport-tray
+orlando     2720  0.0  0.6 904688 100624 ?       Sl   14:10   0:00 mintUpdate
+orlando     2847  0.0  0.1 712192 19836 ?        Ssl  14:12   0:00 /usr/libexec/xdg-desktop-portal
+orlando     2864  0.0  0.0 309492  6484 ?        Ssl  14:12   0:00 /usr/libexec/xdg-permission-store
+orlando     2869  0.0  0.0 610816  8008 ?        Ssl  14:12   0:00 /usr/libexec/xdg-document-portal
+root        2890  0.0  0.0   2704  2056 ?        Ss   14:12   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+orlando     2893  0.0  0.0 384120  7272 ?        Ssl  14:12   0:00 /usr/libexec/xdg-desktop-portal-xapp
+orlando     2935  0.0  0.1 453188 28940 ?        Ssl  14:12   0:00 /usr/libexec/xdg-desktop-portal-gtk
+orlando     2941  0.0  0.0   9948  3624 ?        S    14:12   0:00 /bin/bash /usr/bin/brave-browser-stable
+orlando     2946  0.0  0.0   8436  1868 ?        S    14:12   0:00 cat
+orlando     2947  0.0  0.0   8436  1872 ?        S    14:12   0:00 cat
+orlando     2948  1.2  2.2 51393204 366988 ?     SLl  14:12   0:23 /opt/brave.com/brave/brave
+orlando     3000  0.0  0.0 50354776 4108 ?       Sl   14:12   0:00 /opt/brave.com/brave/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/orlando/.config/BraveSoftware/Brave-Browser/Crash Reports --metrics-dir=/home/orlando/.config/BraveSoftware/Brave-Browser --url=https://cr.brave.com --annotation=lsb-release=Linux Mint 22 --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=147.1.89.141 --initial-client-fd=5 --shared-client-connection
+orlando     3006  0.0  0.0 50345540 3428 ?       Sl   14:12   0:00 /opt/brave.com/brave/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/orlando/.config/BraveSoftware/Brave-Browser/Crash Reports --url=https://cr.brave.com --annotation=lsb-release=Linux Mint 22 --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=147.1.89.141 --initial-client-fd=4 --shared-client-connection
+orlando     3017  0.0  0.4 50780564 75920 ?      S    14:12   0:00 /opt/brave.com/brave/brave --type=zygote --no-zygote-sandbox --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable
+orlando     3018  0.0  0.4 50780552 76080 ?      S    14:12   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable
+orlando     3045  0.0  0.1 50780580 20204 ?      S    14:12   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable
+orlando     3073  0.7  1.2 51277872 209516 ?     Sl   14:12   0:15 /opt/brave.com/brave/brave --type=gpu-process --ozone-platform=x11 --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable --gpu-preferences=UAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAYAAAAAAAAABgAAAAAAAAAAQAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --shared-files --metrics-shmem-handle=4,i,17890293074604854587,5489162283476815226,262144 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190708988185955192
+orlando     3074  0.2  0.8 50875872 135780 ?     Sl   14:12   0:05 /opt/brave.com/brave/brave --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16618229293600225380,16241511738222586966,524288 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190708989122997041
+orlando     3092  0.0  0.3 50839512 61652 ?      Sl   14:12   0:00 /opt/brave.com/brave/brave --type=utility --utility-sub-type=storage.mojom.StorageService --lang=pt-BR --service-sandbox-type=utility --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4438588740882633055,12864309488377298951,524288 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190708990060038890
+orlando     3138  0.7  1.4 1461814152 230188 ?   Sl   14:12   0:13 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=273630690 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17000296837730831422,5519590949092267742,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190708993808206286
+orlando     3647  0.1  0.3 548964 49540 ?        Ssl  14:14   0:02 /usr/libexec/gnome-terminal-server
+orlando     3656  0.0  0.0  12760  6984 pts/0    Ss   14:14   0:00 bash
+orlando     3669  0.1  0.5 1206716 83724 ?       Sl   14:14   0:01 /usr/bin/nemo
+orlando     3949  0.4  1.3 1459850124 225240 ?   Sl   14:15   0:08 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=32 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=434120833 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11252785811493748923,5642744482677813542,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709016297210662
+orlando     4118  0.0  0.7 1459817872 121444 ?   Sl   14:15   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=35 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=449547298 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,7911834070255394746,11124525251248235484,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709019108336209
+orlando     4127  0.0  0.5 50837136 94460 ?      Sl   14:15   0:00 /opt/brave.com/brave/brave --type=utility --utility-sub-type=audio.mojom.AudioService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,1308431914136946694,2806023191000821867,524288 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709020045378058
+orlando     4216  0.0  0.9 1459830792 151304 ?   Sl   14:15   0:01 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=40 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=476883595 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8460976918702558144,9794296202240144704,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709023793545454
+orlando     4428  0.1  1.0 1459827352 175708 ?   Sl   14:16   0:02 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=41 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=523865730 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13789682809289749731,15303576721073239718,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709024730587303
+orlando     4439  0.0  0.4 1459743268 79480 ?    Sl   14:16   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=3000 --enable-crash-reporter=13c0698e-0723-42de-bc1e-e252e235db08, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=x11 --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=42 --time-ticks-at-unix-epoch=-1780074468840922 --launch-time-ticks=524650491 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13600315158518578952,13166309457807961243,2097152 --field-trial-handle=3,i,5576409439368304778,6169906131566617558,262144 --variations-seed-version=main@2ec966610bf1e90d254a1cf86150924bee248f27 --pseudonymization-salt-handle=7,i,16593213361966396994,3446433472006350381,4 --trace-process-track-uuid=3190709025667629152
+root        5336  0.0  0.0      0     0 ?        I    14:23   0:00 [kworker/8:2]
+root        5372  0.0  0.0      0     0 ?        I    14:26   0:00 [kworker/6:1]
+orlando     5395  0.5  1.1 1461544160 185656 ?   SLsl 14:27   0:05 /usr/share/code/code .
+orlando     5400  0.0  0.3 33805996 49120 ?      S    14:27   0:00 /usr/share/code/code --type=zygote --no-zygote-sandbox
+orlando     5401  0.0  0.3 33805980 49080 ?      S    14:27   0:00 /usr/share/code/code --type=zygote
+orlando     5403  0.0  0.0 33806008 12812 ?      S    14:27   0:00 /usr/share/code/code --type=zygote
+orlando     5418  0.0  0.0 50353364 3712 ?       Sl   14:27   0:00 /usr/share/code/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=/home/orlando/.config/Code/Crashpad --url=appcenter://code?aid=fba07a4d-84bd-4fc8-a125-9640fc8ce171&uid=c3a253d7-5ae9-4122-9c55-3e97e944fee1&iid=c3a253d7-5ae9-4122-9c55-3e97e944fee1&sid=c3a253d7-5ae9-4122-9c55-3e97e944fee1 --annotation=_companyName=Microsoft --annotation=_productName=VSCode --annotation=_version=1.109.5 --annotation=lsb-release=Linux Mint 22 --annotation=plat=Linux --annotation=prod=Electron --annotation=ver=39.3.0 --initial-client-fd=48 --shared-client-connection
+orlando     5433  0.4  0.9 34331944 157140 ?     Sl   14:27   0:04 /usr/share/code/code --type=zygote --no-zygote-sandbox
+orlando     5442  0.1  0.4 33929940 74600 ?      Sl   14:27   0:01 /proc/self/exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=5418 --enable-crash-reporter=9c844b61-1398-46a0-8334-e809c90e627c,no_channel --user-data-dir=/home/orlando/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,10898587814998091074,2652154034217487271,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync --disable-features=CalculateNativeWinOcclusion,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --trace-process-track-uuid=3190708989122997041
+orlando     5485  2.1  1.6 1461377148 272368 ?   Sl   14:27   0:22 /usr/share/code/code --type=zygote
+orlando     5505  1.4  0.7 1461333008 116576 ?   Sl   14:27   0:15 /proc/self/exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=5418 --enable-crash-reporter=9c844b61-1398-46a0-8334-e809c90e627c,no_channel --user-data-dir=/home/orlando/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,10898587814998091074,2652154034217487271,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync --disable-features=CalculateNativeWinOcclusion,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --trace-process-track-uuid=3190708990997080739
+orlando     5506  0.0  0.6 1478127184 102152 ?   Sl   14:27   0:00 /proc/self/exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=pt-BR --service-sandbox-type=none --crashpad-handler-pid=5418 --enable-crash-reporter=9c844b61-1398-46a0-8334-e809c90e627c,no_channel --user-data-dir=/home/orlando/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,10898587814998091074,2652154034217487271,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync --disable-features=CalculateNativeWinOcclusion,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --trace-process-track-uuid=3190708991934122588
+orlando     5535  0.2  0.9 1461333832 151292 ?   Sl   14:27   0:02 /proc/self/exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=pt-BR --service-sandbox-type=none --dns-result-order=ipv4first --experimental-network-inspection --inspect-port=0 --crashpad-handler-pid=5418 --enable-crash-reporter=9c844b61-1398-46a0-8334-e809c90e627c,no_channel --user-data-dir=/home/orlando/.config/Code --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,10898587814998091074,2652154034217487271,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EarlyEstablishGpuChannel,EstablishGpuChannelAsync --disable-features=CalculateNativeWinOcclusion,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --trace-process-track-uuid=3190708992871164437
+root        5803  0.0  0.0      0     0 ?        I    14:28   0:00 [kworker/0:2-events]
+root        5880  0.0  0.0      0     0 ?        I    14:32   0:00 [kworker/u24:0-events_power_efficient]
+root        5897  0.1  0.2 623844 46196 ?        Ssl  14:33   0:01 /usr/libexec/fwupd/fwupd
+root        5920  0.0  0.0      0     0 ?        I    14:33   0:00 [kworker/11:0-inet_frag_wq]
+root        5921  0.0  0.0      0     0 ?        I    14:33   0:00 [kworker/5:1-events]
+root        5924  0.0  0.0      0     0 ?        I    14:33   0:00 [kworker/7:0-inet_frag_wq]
+orlando     6194  0.0  0.0 320424 10088 ?        Sl   14:41   0:00 /usr/libexec/gvfsd-http --spawner :1.32 /org/gtk/gvfs/exec_spaw/1
+orlando     6201 18.0  3.5 3654608 569192 ?      Sl   14:41   0:30 /usr/lib/firefox/firefox https://github.com/login/oauth/authorize?client_id=3a723b10ac5575cc5bb9&scope=repo%20user%20workflow&state=a8169054-244f-417a-b02e-f92e90650664
+orlando     6207  0.0  0.0 151120  3188 ?        Sl   14:41   0:00 /usr/lib/firefox/crashhelper 6201 9 /tmp/ 11
+orlando     6282  0.0  0.2 375940 45324 ?        Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -parentBuildID 20260415192539 -prefsHandle 0:37237 -prefMapHandle 1:285783 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {d0a14eb8-7272-4057-b818-eb5698a3b2ad} -parentPid 6201 -crashReporter 5 -crashHelper 6 -appDir /usr/lib/firefox/browser 1 socket
+root        6303  0.0  0.0      0     0 ?        I    14:41   0:00 [kworker/u24:3-events_unbound]
+orlando     6330  0.0  0.1 449948 28112 ?        S    14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {3a608d8e-e69d-43ea-8444-4135ae983553} -parentPid 6201 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 2 forkserver
+orlando     6359  0.2  0.6 2650444 112396 ?      Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:38002 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {d2e0bebf-9807-47b8-96c9-da947f33c145} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 3 tab
+orlando     6380  0.0  0.2 617724 46548 ?        Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -parentBuildID 20260415192539 -prefsHandle 0:38002 -prefMapHandle 1:285783 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {36258878-fb0d-4abb-8049-50ea249ceb06} -parentPid 6201 -crashReporter 5 -crashHelper 6 -appDir /usr/lib/firefox/browser 4 rdd
+orlando     6408  2.4  1.2 2759000 200356 ?      Sl   14:41   0:03 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:32974 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {73efa2c1-51b3-43fa-842f-6a612f48c243} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 5 tab
+orlando     6449  0.0  0.4 2601656 77176 ?       Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:32974 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {868b9dd2-21c3-4333-b3af-f9d5264c2f6c} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 7 tab
+orlando     6516  0.0  0.2 463368 35016 ?        Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -parentBuildID 20260415192539 -sandboxingKind 0 -prefsHandle 0:49658 -prefMapHandle 1:285783 -sandboxReporter 2 -chrootClient 3 -ipcHandle 4 -initialChannelId {eb474c8e-1412-4ce4-9576-0250b836a25f} -parentPid 6201 -crashReporter 5 -crashHelper 6 -appDir /usr/lib/firefox/browser 8 utility
+orlando     6519  0.0  0.4 2601656 77420 ?       Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:44497 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {20b7fb22-ed7f-4733-bc90-de589a39ae87} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 9 tab
+orlando     6547  0.4  0.8 2642164 132936 ?      Sl   14:41   0:00 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:49658 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {c26f3351-1282-4fc4-9e19-12a692c5077a} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 10 tab
+root        6658  0.0  0.0      0     0 ?        I    14:42   0:00 [kworker/10:1-events]
+root        6695  0.0  0.0      0     0 ?        I    14:42   0:00 [kworker/4:0]
+orlando     6700  0.0  0.4 2602540 77576 ?       Sl   14:42   0:00 /usr/lib/firefox/firefox-bin -contentproc -isForBrowser -prefsHandle 0:44837 -prefMapHandle 1:285783 -jsInitHandle 2:156120 -parentBuildID 20260415192539 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {487dd505-492c-4ba6-89c1-45d6815c9162} -parentPid 6201 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox/omni.ja -appomni /usr/lib/firefox/browser/omni.ja -appDir /usr/lib/firefox/browser 11 tab
+root        6840  0.1  0.0      0     0 ?        I    14:42   0:00 [kworker/11:2-i915-unordered]
+root        6841  0.0  0.0      0     0 ?        I    14:42   0:00 [kworker/0:0]
+orlando     6842  2.0  1.0 38446316 161916 ?     Sl   14:42   0:01 /usr/lib/github-desktop/github-desktop --enable-crashpad
+orlando     6847  0.0  0.3 33773996 48948 ?      S    14:42   0:00 /usr/lib/github-desktop/github-desktop --type=zygote --no-zygote-sandbox --enable-crashpad --enable-crashpad
+orlando     6848  0.0  0.3 33773988 49184 ?      S    14:42   0:00 /usr/lib/github-desktop/github-desktop --type=zygote --enable-crashpad --enable-crashpad
+orlando     6850  0.0  0.0 33773988 10448 ?      S    14:42   0:00 /usr/lib/github-desktop/github-desktop --type=zygote --enable-crashpad --enable-crashpad
+orlando     6877  1.2  0.8 34212040 140564 ?     Sl   14:42   0:01 /usr/lib/github-desktop/github-desktop --type=gpu-process --enable-crashpad --enable-crash-reporter=3319fdfb-dead-48be-b25e-392284e9f1a3,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --gpu-preferences=WAAAAAAAAAAgAAAIAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=0,i,577635287649089157,5531568104384561888,131072 --disable-features=SpareRendererForSitePerProcess
+orlando     6886  0.1  0.4 33839956 67132 ?      Sl   14:42   0:00 /usr/lib/github-desktop/github-desktop --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --enable-crashpad --enable-crash-reporter=3319fdfb-dead-48be-b25e-392284e9f1a3,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,577635287649089157,5531568104384561888,131072 --disable-features=SpareRendererForSitePerProcess --enable-crashpad
+orlando     6890  4.7  1.1 46730060 184964 ?     SLl  14:42   0:04 /usr/lib/github-desktop/github-desktop --type=renderer --enable-crashpad --enable-crash-reporter=3319fdfb-dead-48be-b25e-392284e9f1a3,no_channel --user-data-dir=/home/orlando/.config/GitHub Desktop --app-path=/usr/lib/github-desktop/resources/app --no-sandbox --no-zygote --disable-blink-features=Auxclick --lang=pt-BR --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=2110524104 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,577635287649089157,5531568104384561888,131072 --disable-features=SpareRendererForSitePerProcess --enable-crashpad
+orlando     7070  0.0  0.0 462864  9428 ?        Sl   14:43   0:00 /usr/libexec/gvfsd-network --spawner :1.32 /org/gtk/gvfs/exec_spaw/2
+orlando     7078  0.0  0.0 390912  9512 ?        Sl   14:43   0:00 /usr/libexec/gvfsd-dnssd --spawner :1.32 /org/gtk/gvfs/exec_spaw/3
+root        7103  0.0  0.0      0     0 ?        I    14:43   0:00 [kworker/2:0]
+root        7172  0.0  0.0      0     0 ?        I    14:44   0:00 [kworker/7:2-cgroup_release]
+root        7173  0.0  0.0      0     0 ?        I    14:44   0:00 [kworker/3:0]
+orlando     7178  0.0  0.0  13864  4876 pts/0    R+   14:44   0:00 ps aux
