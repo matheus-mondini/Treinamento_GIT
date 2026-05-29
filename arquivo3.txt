@@ -97,7 +97,7 @@ root         104  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-at
 root         105  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-md]
 root         106  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-md_bi]
 root         107  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-edac-]
-root         108  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-devfr]
+
 root         109  0.0  0.0      0     0 ?        S    14:07   0:00 [watchdogd]
 root         110  0.0  0.0      0     0 ?        I    14:07   0:00 [kworker/1:1-i915-unordered]
 root         111  0.0  0.0      0     0 ?        I<   14:07   0:00 [kworker/R-quota]
@@ -309,7 +309,7 @@ root        5372  0.0  0.0      0     0 ?        I    14:26   0:00 [kworker/6:1]
 orlando     5395  3.1  1.1 1461548260 183980 ?   SLsl 14:27   0:03 /usr/share/code/code .
 root        5396  0.0  0.0      0     0 ?        I    14:27   0:00 [kworker/u24:4-events_unbound]
 root        5397  0.0  0.0      0     0 ?        I    14:27   0:00 [kworker/u24:5]
-orlando     5400  0.0  0.3 33805996 49120 ?      S    14:27   0:00 /usr/share/code/code --type=zygote --no-zygote-sandbox
+orlandoooooooo    5400  0.0  0.3 33805996 49120 ?      S    14:27   0:00 /usr/share/code/code --type=zygote --no-zygote-sandbox
 orlando     5401  0.0  0.3 33805980 49080 ?      S    14:27   0:00 /usr/share/code/code --type=zygote
 orlando     5403  0.0  0.0 33806008 12812 ?      S    14:27   0:00 /usr/share/code/code --type=zygote
 orlando     5418  0.0  0.0 50353364 3536 ?       Sl   14:27   0:00 /usr/share/code/chrome_crashpad_handler --monitor-self-annotation=ptype=crashpad-handler --no-rate-limit --database=/home/orlando/.config/Code/Crashpad --url=appcenter://code?aid=fba07a4d-84bd-4fc8-a125-9640fc8ce171&uid=c3a253d7-5ae9-4122-9c55-3e97e944fee1&iid=c3a253d7-5ae9-4122-9c55-3e97e944fee1&sid=c3a253d7-5ae9-4122-9c55-3e97e944fee1 --annotation=_companyName=Microsoft --annotation=_productName=VSCode --annotation=_version=1.109.5 --annotation=lsb-release=Linux Mint 22 --annotation=plat=Linux --annotation=prod=Electron --annotation=ver=39.3.0 --initial-client-fd=48 --shared-client-connection
